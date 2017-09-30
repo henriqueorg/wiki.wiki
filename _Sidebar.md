@@ -1,1 +1,1 @@
-[Cartola VIP](cartolavip.com.br)
+[Cartola VIP](http://www.cartolavip.com.br/)
