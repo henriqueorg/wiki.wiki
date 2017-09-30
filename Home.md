@@ -7,4 +7,11 @@ Wiki feita para centralizar as informações sobre todos os projetos, responsabi
 |------------------|---------------|-----------------|---------------|-----------------|
 | [UnB](#)|[HLD](#)|[iFut](#)|[Cartola VIP](#)|[Pessoal](#)|
 
-## Objetivos 2018
+## Responsabilidade Atuais
+
+* UnB - Todas as Matérias, Monitoria, Crédito de extensão
+* iFut - 10% da empresa, plataforma iFut
+* Cartola VIP - Gerência do site, Criação do SmartCartola
+* Clientes HLD - Storica, Trwip, Igglus, Nave Mãe, Impakto, Cleber Alves
+* Pessoal - Familia, Maria Clara, Peso, Finanças, Promessa
+* Momentaneamente - HackaThomas
