@@ -2,7 +2,7 @@
 
 # Entidades Principais
 
-* [Universidade de Brasilia](#)
+* [Universidade de Brasilia](https://github.com/henriqueorg/wiki/wiki/Universidade-de-Brasilia)
 * [HLD](#)
 * [iFut](#)
 * [Cartola VIP](#)
