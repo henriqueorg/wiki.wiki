@@ -1,3 +1,5 @@
-<br><p align="center"> <img src="https://i.imgur.com/BZOGnkE.png" width="200"></p></br>
-
 # HLD
+
+## Objetivos 2017
+
+## Objetivos 2018
