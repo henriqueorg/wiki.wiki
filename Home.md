@@ -3,7 +3,7 @@ Wiki feita para centralizar as informações sobre todos os projetos, responsabi
 
 ## Quick Navigation
 
-|<br><p> <img src="https://i.imgur.com/UaYlTlA.png" width="100"></p></br>|<br><p> <img src="https://i.imgur.com/S4u42Jb.png" width="100"></p></br>|<br><p> <img src="https://i.imgur.com/aWlsAEX.png" width="100"></p></br>| <br><p> <img src="https://i.imgur.com/3L1PzCz.png" width="100"></p></br> |<br><p> <img src="https://i.imgur.com/AYC26hJ.png" width="100"></p></br>|
+|<br><p> <img src="https://i.imgur.com/5lGQWgH.png" width="100"></p></br>|<br><p> <img src="https://i.imgur.com/AJZQ7Gw.png" width="100"></p></br>|<br><p> <img src="https://i.imgur.com/Bf6FnLl.png" width="100"></p></br>| <br><p> <img src="https://i.imgur.com/XZmWFbe.png" width="100"></p></br> |<br><p> <img src="https://i.imgur.com/zoo4rQl.png" width="100"></p></br>|
 |------------------|---------------|-----------------|---------------|-----------------|
 | [UnB](#)|[HLD](#)|[iFut](#)|[Cartola VIP](#)|[Pessoal](#)|
 
