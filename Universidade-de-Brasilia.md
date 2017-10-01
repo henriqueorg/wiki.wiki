@@ -1,7 +1,11 @@
-## 1.0 Introdução
-Página destinada para o controle geral da Universidade de Brasilia
+## 1.0 Organização geral
+* Matérias
+* Objetivos
+* Curriculo
 
-## Matérias
+## GPP 
+
+[Controle GPP](#)
 
 
 ## Objetivos a Curto Prazo
@@ -9,3 +13,6 @@ Página destinada para o controle geral da Universidade de Brasilia
 ## Objetivos a Médio Prazo
 
 ## Objetivos a Longo Prazo
+| Código | Nome da Matéria   |Done| Atual |
+|--------|-------------------|----|-------|
+| 203882| Desenho de Software| ✅ |       |
